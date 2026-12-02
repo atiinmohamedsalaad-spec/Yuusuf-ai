@@ -1,9 +1,13 @@
 {
-  "name": "yuusuf-ai-gemini",
+  "name": "yuusuf-ai-cloudflare",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
-  "engines": { "node": ">=22" },
-  "dependencies": { "@google/genai": "^3.6.1", "dotenv": "^16.4.7" }
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
 }
